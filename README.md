@@ -1,26 +1,26 @@
-# Repositorio de la base de datos del sistema de gestión hotelera
+# Hotel Management Database Repository
 
-Este repositorio contiene toda la documentación y los recursos relacionados con la base de datos del proyecto del sistema de gestión hotelera.
+This repository contains all database-related documentation and resources for the Hotel Management System project.
 
-## Contenido del repositorio
+## Repository Contents
 
-- Documentación de la base de datos
-- ADR (registros de decisiones de arquitectura)
-- Historias de usuario
-- Documentos de análisis y diseño de la base de datos
-- Scripts de PostgreSQL
-- Registros de cambios de Liquibase
-- Scripts DDL, DML, DCL y TCL
-- Funciones, procedimientos, desencadenadores y vistas
-- Vistas materializadas e índices
-- Archivos de configuración de Docker
-- Guías técnicas y documentos de seguimiento del proyecto
+- Database documentation
+- ADRs (Architecture Decision Records)
+- User stories
+- Database analysis and design documents
+- PostgreSQL scripts
+- Liquibase changelogs
+- DDL, DML, DCL and TCL scripts
+- Functions, procedures, triggers and views
+- Materialized views and indexes
+- Docker configuration files
+- Technical guides and project tracking documents
 
-## Objetivo
+## Purpose
 
-El objetivo de este repositorio es centralizar y mantener todos los recursos de la base de datos de forma independiente del repositorio principal de la aplicación, mejorando así la organización, la escalabilidad y el mantenimiento.
+The purpose of this repository is to centralize and maintain all database resources independently from the main application repository, improving organization, scalability, and maintenance.
 
-## Tecnologías utilizadas
+## Technologies Used
 
 - PostgreSQL
 - Liquibase
